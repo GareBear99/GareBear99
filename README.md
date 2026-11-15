@@ -81,8 +81,8 @@ I build full production systems across whatever domain needs solving — then co
 - [ARC-Emulator](https://github.com/GareBear99/ARC-Emulator) — 
 - [ARC-Server](https://github.com/GareBear99/ARC-Server) — the fastest static + API server we could build, one server on the ARC core logic.
 - [phone-control](https://github.com/GareBear99/phone-control) — The app that lets Muse control a phone with a finger — through the app, not through Lucid.
-- [ARC-VM](https://github.com/GareBear99/ARC-VM) — the VM-side C runtime for the ARC system — the Module 1 SPSC ring in C11, and the Linux VM that will host ARC-Container.
 - [ARC-Container](https://github.com/GareBear99/ARC-Container) — the Linux container tool for the Lucid agent — a sandboxed Linux environment per agent session.
+- [ARC-VM](https://github.com/GareBear99/ARC-VM) — the VM-side C runtime for the ARC system — the Module 1 SPSC ring in C11, and the Linux VM that will host ARC-Container.
 ---
 
 **Right now:**
