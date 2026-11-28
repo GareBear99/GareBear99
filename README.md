@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/succubus-strip.gif" width="100%" alt="Succubi" />
+</p>
+
+<p align="center">
   <img src="assets/gary-doman-banner.gif" width="100%" alt="Gary Doman" />
 </p>
 
@@ -158,8 +162,4 @@ Available for product builds, audits, architecture work, and sponsorship support
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GareBear99/GareBear99/main/assets/banner.svg" width="100%" alt="Gary Doman live banner" />
-</p>
-
-<p align="center">
-  <img src="assets/succubus-strip.gif" width="100%" alt="Succubi" />
 </p>
