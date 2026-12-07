@@ -68,6 +68,7 @@ I build full production systems across whatever domain needs solving — then co
  
 - [ThingsHappening]()
 - [WraithEternal]()
+- 🎯 [∞SNIP3 — Infinity Snipe](https://garebearproductionz.itch.io/infinity-snipe) — neon pie-slice arena combat on itch.io: solo, local VS with AI slots, and a 100-player AI Royale with giant maps and a shrinking circle. Also free in the browser at [garebear99.github.io/infinity-snip3](https://garebear99.github.io/infinity-snip3/).
 - 👾 [RiftAscent](https://github.com/GareBear99/RiftAscent) — canvas-based action game, prestige cycles, procedural audio, coming to iOS & Android.
 - 🎮 [Neolution](https://github.com/GareBear99/Neolution) — CPU-light Canvas2D rhythm game with 8 lanes, gamepad support, and real-time audio analysis.
 - [SlimeVeil]()
@@ -76,10 +77,8 @@ I build full production systems across whatever domain needs solving — then co
 ---
 ## *NEW*
 - 🪸 [The Reef Code v0.1.9](https://github.com/GareBear99/ascii-clownfish-live/releases/tag/desktop-v0.1.9) — living ASCII reef desktop app: clownfish with memory, sentinel minnows, Carlos the crab and the starfish, camera pan, auto spectator, and the sea serpent arching above the anemone. Mac DMG, Windows, Linux.
-- 🎯 [∞SNIP3 — Infinity Snipe](https://garebearproductionz.itch.io/infinity-snipe) — neon pie-slice arena combat on itch.io: solo, local VS with AI slots, and a 100-player AI Royale with giant maps and a shrinking circle. Also free in the browser at [garebear99.github.io/infinity-snip3](https://garebear99.github.io/infinity-snip3/).
 - 👁️ [SlushView](https://github.com/GareBear99/SlushView) — our own multi-view synthesis model for SlushAI: 8 views in one pass with an exact back view, trained on our own data only, learning from every generation.
 - 🧊 [SlushAI 2.0](https://github.com/GareBear99/SlushAI) — multi-view pipeline with TripoSR inject ratio and a minor driving-intelligence controller, local CPU view route, clean watertight mesh goal.
-- 🍄 Mushroom Cavern — animated pixel scene pack: tall glowing blue mushroom caps over dark rocky tiers, wrapping parallax, preview GIFs and props.
 - [BannerBass](https://github.com/GareBear99/BannerBass) — BannerBass is a no-server static banner maker for music release banners.
 - [SlushAI](https://github.com/GareBear99/SlushAI) — local-first AI 3D modeller (image to 3D model), TripoSR-powered. The avatar builder for Lucid.
 - [Lucid Mouse](https://github.com/GareBear99/Lucid-Mouse) — The Mouse — every pointer Lucid has, mice and finger pointers alike.
