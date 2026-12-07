@@ -76,7 +76,7 @@ I build full production systems across whatever domain needs solving — then co
 
 ---
 ## *NEW*
-- 🪸 [The Reef Code](https://github.com/GareBear99/ascii-clownfish-live) ([v0.1.9 release](https://github.com/GareBear99/ascii-clownfish-live/releases/tag/desktop-v0.1.9)) — living ASCII reef desktop app: clownfish with memory, sentinel minnows, Carlos the crab and the starfish, camera pan, auto spectator, and the sea serpent arching above the anemone. Mac DMG, Windows, Linux.
+- 🪸 [The Reef Code](https://github.com/GareBear99/ascii-clownfish-live/releases) ([repo](https://github.com/GareBear99/ascii-clownfish-live), [v0.1.9](https://github.com/GareBear99/ascii-clownfish-live/releases/tag/desktop-v0.1.9)) — living ASCII reef desktop app: clownfish with memory, sentinel minnows, Carlos the crab and the starfish, camera pan, auto spectator, and the sea serpent arching above the anemone. Mac DMG, Windows, Linux.
 - 👁️ [SlushView](https://github.com/GareBear99/SlushView) — our own multi-view synthesis model for SlushAI: 8 views in one pass with an exact back view, trained on our own data only, learning from every generation.
 - 🧊 [SlushAI 2.0](https://github.com/GareBear99/SlushAI) — multi-view pipeline with TripoSR inject ratio and a minor driving-intelligence controller, local CPU view route, clean watertight mesh goal.
 - [BannerBass](https://github.com/GareBear99/BannerBass) — BannerBass is a no-server static banner maker for music release banners.
