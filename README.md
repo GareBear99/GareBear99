@@ -41,6 +41,8 @@ I build full production systems across whatever domain needs solving — then co
 - 🧲 [GlueMaid](https://github.com/GareBear99/GlueMaid) — free zero-latency JUCE macro bus glue compressor with Smart Glue pattern adaptation, CRUSH parallel compression, and exact Range cap; VST3/AU/Standalone for macOS, Windows, and Linux.
 - 🌌 [SpaceMaid](https://github.com/GareBear99/SpaceMaid) — JUCE spatial effects plugin for depth, width, ambience, and mix space, built around the Nekral Catalyst, Clean Chaos, and All-State Leylines face cards.
 - 📳 [BassMaid](https://github.com/GareBear99/BassMaid) — JUCE low-end enhancement plugin for bass control, sub reinforcement, harmonic weight, and tighter low-frequency balance.
+
+- 🎚️ [MasterMaid](https://garebear99.github.io/MasterMaid/) — deterministic auto-mastering in your browser by the Maid Audio suite: FreeEQ8, SpaceMaid, and GlueMaid applied only where measurements say they are needed; BassMaid coming soon. ([source](https://github.com/GareBear99/MasterMaid))
 - 🧬 [FreeVox8](https://github.com/GareBear99/FreeVox8) — spectral vocoder / ghost-resynthesis / dynamic masking plugin direction.
 - 🎻 [Instrudio](https://github.com/GareBear99/Instrudio) — web/SSOT virtual instrument ecosystem with Studio Violin, piano, harp, bongos, MIDI routing.
 - 🧑‍🦯 [Voxel Audio](https://github.com/GareBear99/Voxel_Audio) — RGB audio visualizer and creator-media routing direction.
