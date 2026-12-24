@@ -38,6 +38,9 @@ I build full production systems across whatever domain needs solving — then co
 ## 🎛️ Flagship Audio / Music Tech
 
 - 🎛️ [FreeEQ8](https://github.com/GareBear99/FreeEQ8) — open-source JUCE/C++ 8-band parametric EQ plugin and current audio-plugin proof-of-work anchor.
+- 🧲 [GlueMaid](https://github.com/GareBear99/GlueMaid) — free zero-latency JUCE macro bus glue compressor with Smart Glue pattern adaptation, CRUSH parallel compression, and exact Range cap; VST3/AU/Standalone for macOS, Windows, and Linux.
+- 🌌 [SpaceMaid](https://github.com/GareBear99/SpaceMaid) — JUCE spatial effects plugin for depth, width, ambience, and mix space, built around the Nekral Catalyst, Clean Chaos, and All-State Leylines face cards.
+- 📳 [BassMaid](https://github.com/GareBear99/BassMaid) — JUCE low-end enhancement plugin for bass control, sub reinforcement, harmonic weight, and tighter low-frequency balance.
 - 🧬 [FreeVox8](https://github.com/GareBear99/FreeVox8) — spectral vocoder / ghost-resynthesis / dynamic masking plugin direction.
 - 🎻 [Instrudio](https://github.com/GareBear99/Instrudio) — web/SSOT virtual instrument ecosystem with Studio Violin, piano, harp, bongos, MIDI routing.
 - 🧑‍🦯 [Voxel Audio](https://github.com/GareBear99/Voxel_Audio) — RGB audio visualizer and creator-media routing direction.
