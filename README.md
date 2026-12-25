@@ -90,9 +90,9 @@ I build full production systems across whatever domain needs solving — then co
 - [Lucid Mouse](https://github.com/GareBear99/Lucid-Mouse) — The Mouse — every pointer Lucid has, mice and finger pointers alike.
 - [Lucid Terminal](https://github.com/GareBear99/lucid-terminal) — AI-Native Terminal with LuciferAI Built-In. The main platform.
 - [Lucid File Commander](https://github.com/GareBear99/Lucid-File-Commander) — Lucid's native, governed way to command files.
-- [Gatorrent](https://github.com/GareBear99/Gatorrent) — 
-- [ARC-SeedCatalog](https://github.com/GareBear99/ARC-SeedCatalog) — 
-- [ARC-Emulator](https://github.com/GareBear99/ARC-Emulator) — 
+- [Gatorrent](https://github.com/GareBear99/Gatorrent) — torrent, YouTube & SoundCloud downloads in one app, with a creature economy. V1.0.0 Alpha released for Intel Macs.
+- [ARC-SeedCatalog](https://github.com/GareBear99/ARC-SeedCatalog) — static zero-title split-bundle catalog ingestion for ARC-Core, Arc-RAR, and OmniBinary — authorized catalog JSON in, verifiable proof bundles out, raw titles never exported.
+- [ARC-Emulator](https://github.com/GareBear99/ARC-Emulator) — legally clean, binary-first emulator framework for preservation, deterministic replay, save-state proof, and input timelines (N64 first; does not yet emulate commercial games).
 - [ARC-Server](https://github.com/GareBear99/ARC-Server) — the fastest static + API server we could build, one server on the ARC core logic.
 - [phone-control](https://github.com/GareBear99/phone-control) — The app that lets Muse control a phone with a finger — through the app, not through Lucid.
 - [ARC-Container](https://github.com/GareBear99/ARC-Container) — the Linux container tool for the Lucid agent — a sandboxed Linux environment per agent session.
