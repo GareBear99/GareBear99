@@ -46,6 +46,7 @@ I build full production systems across whatever domain needs solving — then co
 - 🧬 [FreeVox8](https://github.com/GareBear99/FreeVox8) — spectral vocoder / ghost-resynthesis / dynamic masking plugin direction.
 - 🎻 [Instrudio](https://github.com/GareBear99/Instrudio) — web/SSOT virtual instrument ecosystem with Studio Violin, piano, harp, bongos, MIDI routing.
 - 🧑‍🦯 [Voxel Audio](https://github.com/GareBear99/Voxel_Audio) — RGB audio visualizer and creator-media routing direction.
+- 🔎 [Universal Audio Analyzer](https://github.com/GareBear99/Universal-Audio-Analyzer) — free local browser audio analyzer and lightweight stem splitter: BPM, key, Camelot, energy scores, and downloadable WAV stems, no uploads and no account. ([open it live](https://garebear99.github.io/Universal-Audio-Analyzer/))
 - 🔊 [TizWildin Hub](https://github.com/GareBear99/TizWildinEntertainmentHUB) — plugin/list/pack/router ecosystem front door.
 ---
 - 🪑 [ARC-AudioBench](https://github.com/GareBear99/ARC-AudioBench) — Open Source audio tool benchmarking software.
