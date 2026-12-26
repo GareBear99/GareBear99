@@ -40,6 +40,7 @@ I build full production systems across whatever domain needs solving — then co
 - 🎛️ [FreeEQ8](https://github.com/GareBear99/FreeEQ8) — open-source JUCE/C++ 8-band parametric EQ plugin and current audio-plugin proof-of-work anchor.
 - 🧲 [GlueMaid](https://github.com/GareBear99/GlueMaid) — free zero-latency JUCE macro bus glue compressor with Smart Glue pattern adaptation, CRUSH parallel compression, and exact Range cap; VST3/AU/Standalone for macOS, Windows, and Linux.
 - 🌌 [SpaceMaid](https://github.com/GareBear99/SpaceMaid) — JUCE spatial effects plugin for depth, width, ambience, and mix space, built around the Nekral Catalyst, Clean Chaos, and All-State Leylines face cards.
+- 🎹 [Therum](https://github.com/GareBear99/Therum_JUCE-Plugin) — free JUCE wavetable synthesizer, v1.0.0 alpha for macOS, Windows, and Linux; VST3/AU/Standalone.
 - 📳 [BassMaid](https://github.com/GareBear99/BassMaid) — JUCE low-end enhancement plugin for bass control, sub reinforcement, harmonic weight, and tighter low-frequency balance.
 
 - 🎚️ [MasterMaid](https://garebear99.github.io/MasterMaid/) — deterministic auto-mastering in your browser by the Maid Audio suite: FreeEQ8, SpaceMaid, and GlueMaid applied only where measurements say they are needed; BassMaid coming soon. ([source](https://github.com/GareBear99/MasterMaid))
